@@ -1,5 +1,7 @@
 # WasteWise — Sort smarter. Waste less.
 
+![WasteWise App Preview](docs/preview.png)
+
 A mobile-first waste-sorting assistant for homes, offices and neighbourhoods. Snap or describe
 any item and Lulu tells you which bin it goes in and how to prepare it.
 
